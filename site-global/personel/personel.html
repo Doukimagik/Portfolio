@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio Ewen Huou</title>
+    <link rel="icon" href="../../image/logo.png" type="image/png">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="personel.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav>
+            <a href="../../index.html" class="nav-retour">retour</a>
+            <a href="../presentation/presentation.html">Accueil</a>
+            <a href="personel.html" class="active">Personnel</a>
+            <a href="../profesionel/professionel.html">Professionnel</a>
+            <a href="../academique/academique.html">Académique</a>
+        </nav>
+    </header>
+
+<main class="container">
+
+    <!-- Image de Profil -->
+    <div class="photo-crop"></div>
+
+    <h1>Projet personnel</h1>
+    <p class="description">
+        Vous retrouverez ici tous mes Projets <br>
+        personnels.
+    </p>
+
+    <!-- Timeline scrollable -->
+    <div class="carousel-wrapper">
+        <nav class="project-nav">
+            <button class="step active" data-src="experience/exp1.html">Début</button>
+            <button class="step" data-src="experience/exp2.html">Projet 1</button>
+            <button class="step" data-src="experience/exp3.html">Projet 2</button>
+            <button class="step" data-src="experience/exp4.html">Projet 3</button>
+            <button class="step" data-src="experience/exp5.html">Projet 4</button>
+            <button class="step" data-src="experience/exp6.html">Projet 5</button>
+            <button class="step" data-src="experience/exp7.html">Aujourd'hui</button>
+        </nav>
+
+        <!-- Indicateurs scroll -->
+        <div class="scroll-indicators">
+            <span class="left-indicator">&#x2022;&#x2022;&#x2022;</span>
+            <span class="right-indicator">&#x2022;&#x2022;&#x2022;</span>
+        </div>
+    </div>
+
+    <!-- Contenu affiché -->
+    <div class="experience-content">
+        <iframe 
+            id="experienceFrame"
+            src="experience/exp1.html"
+            frameborder="0">
+        </iframe>
+    </div>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 – Ewen Huou. Tous droits réservés.<br>mise à jour: 05/02/2026</p>
+</footer>
+
+    <!-- Lien vers js -->
+    <script src="personel.js"></script>
+</body>
+</html>

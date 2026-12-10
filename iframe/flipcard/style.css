@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto+Mono');
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+body {
+  background: #222;
+  font-family: 'Roboto Mono';
+  text-align: center;
+  padding: 2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent;
+}
+
+/* FLIP CARD */
+.flip {
+  position: relative;
+  width: 400px;
+  height: 220px;
+  margin: auto;
+}
+
+.flip > .front,
+.flip > .back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  padding: 1em 2em;
+  backface-visibility: hidden;
+  transition: transform 0.5s cubic-bezier(.175, .885, .32, 1.275);
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+/* FRONT */
+.flip > .front {
+  transform: rotateY(0deg);
+}
+
+/* BACK */
+.flip > .back {
+  transform: rotateY(-180deg);
+}
+
+/* HOVER EFFECT */
+.flip:hover > .front {
+  transform: rotateY(180deg);
+}
+
+.flip:hover > .back {
+  transform: rotateY(0deg);
+}
+
+/* TEXT */
+.text-shadow {
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}

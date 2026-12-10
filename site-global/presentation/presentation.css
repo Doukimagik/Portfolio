@@ -1,0 +1,296 @@
+/* =====================
+   PRESENTATION – STYLE EDITORIAL
+===================== */
+
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+
+.presentation {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* TITRE */
+.page-title {
+    font-size: 56px;
+    font-weight: 600;
+    text-align: left;
+    margin-bottom: 120px;
+    letter-spacing: -1px;
+}
+
+/* =====================
+   INTRO
+===================== */
+
+.intro {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 80px;
+    align-items: center;
+    margin-bottom: 160px;
+}
+
+.intro-text {
+    text-align: left;
+}
+
+.intro-text h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.intro-text p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #cfcfcf;
+    margin-bottom: 25px;
+}
+
+.intro-image img {
+    width: 100%;
+    border-radius: 28px;
+    object-fit: cover;
+}
+
+/* =====================
+   BLOCS GENERAUX
+===================== */
+
+.bloc {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+    align-items: center;
+    margin-bottom: 180px;
+}
+
+.bloc, .intro {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+.bloc.reverse {
+    direction: rtl;
+}
+
+.bloc.reverse > * {
+    direction: ltr;
+}
+
+.bloc-text {
+    text-align: left;
+}
+
+.bloc-text h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.bloc-text p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #cfcfcf;
+    margin-bottom: 20px;
+}
+
+/* =====================
+   IMAGES
+===================== */
+
+.bloc-image img {
+    width: 100%;
+    border-radius: 26px;
+}
+
+.bloc-iframe1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.bloc-iframe1 iframe {
+    width: 100%;
+    max-width: 700px;
+    height: 160px; /* ← clé du problème */
+    border-radius: 18px;
+    border: 2px solid #ffffff;
+    overflow: hidden;
+}
+
+.bloc-iframe2 {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.bloc-iframe2 iframe {
+    width: 100%;
+    max-width: 300px;
+    height: 400px;
+    border-radius: 18px;
+    border: 2px solid #ffffff;
+    overflow: hidden;
+}
+
+.bloc-iframe3 {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.bloc-iframe3 iframe {
+    width: 100%;
+    max-width: 700px;
+    height: 280px;
+    border-radius: 18px;
+    border: 2px solid #ffffff;
+    overflow: hidden;
+}
+
+/* =====================
+   RESPONSIVE – MOBILE
+===================== */
+@media (max-width: 768px) {
+
+    /* GLOBAL */
+    .presentation {
+        padding: 0 20px;
+        width: 100%;
+    }
+
+    .presentation,
+    .intro-text,
+    .bloc-text {
+        padding-left: 15px;   /* léger décalage à gauche */
+        padding-right: 10px;  /* garde un petit espace à droite déjà présent */
+        box-sizing: border-box;
+    }
+
+    body {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    main.container {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* TITRE */
+    .page-title {
+        font-size: 36px;
+        margin-bottom: 60px;
+        text-align: center;
+    }
+
+    /* =====================
+       INTRO (texte puis image)
+    ===================== */
+
+    .intro {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        margin-bottom: 80px;
+        width: 100%;
+    }
+
+    .intro-text {
+        text-align: center;
+        width: 100%;
+    }
+
+    .intro-text h2 {
+        font-size: 24px;
+    }
+
+    .intro-text p {
+        font-size: 16px;
+    }
+
+    .intro-text,
+    .bloc-text {
+        padding: 0 10px;   /* empêche le texte d’être collé */
+        box-sizing: border-box;
+    }
+
+    .intro-image {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .intro-image img {
+        width: 100%;
+        max-width: 280px;
+        display: block;
+    }
+
+    /* =====================
+       BLOCS (texte puis iframe)
+    ===================== */
+
+    .bloc,
+    .bloc.reverse {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        margin-bottom: 100px;
+        width: 100%;
+        direction: ltr;
+    }
+
+    .bloc-text {
+        text-align: center;
+        width: 100%;
+    }
+
+    .bloc-text h2 {
+        font-size: 24px;
+    }
+
+    .bloc-text p {
+        font-size: 16px;
+    }
+
+    /* =====================
+       IFRAMES
+    ===================== */
+    iframe {
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .bloc-iframe1,
+    .bloc-iframe2,
+    .bloc-iframe3 {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .bloc-iframe1 iframe,
+    .bloc-iframe2 iframe,
+    .bloc-iframe3 iframe {
+        width: 100%;
+        max-width: 100%;
+        border-radius: 18px;
+    }
+
+    .bloc-iframe1 iframe {
+        height: 200px;
+    }
+
+    .bloc-iframe2 iframe {
+        height: 300px;
+    }
+
+    .bloc-iframe3 iframe {
+        height: 220px;
+    }
+}

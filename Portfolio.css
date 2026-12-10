@@ -27,6 +27,7 @@ html, body {
     height: 100%;
     overflow-y: scroll;   /* le scroll fonctionne */
     scrollbar-width: none; /* Firefox */
+    overflow-x: hidden;
 }
 
 /* Chrome, Edge, Safari */
@@ -236,4 +237,58 @@ h1 {
 .footer p {
     margin: 0;
     font-size: 14px;
+}
+
+/* ===== Adaptation Mobile ===== */
+@media (max-width: 600px) {
+
+    /* Grille des projets et contacts devient verticale */
+    .grid-section {
+        display: flex;
+        flex-direction: column;
+        gap: 15px; /* espace entre les blocs */
+    }
+
+    /* Alignement des boutons de copie pour chaque ligne */
+    .copy-container {
+        flex-direction: column;
+        gap: 10px;
+        align-items: stretch; /* prend toute la largeur */
+    }
+
+    .copy-btn,
+    .block.contact {
+        width: 100%; /* tous les boutons prennent la largeur */
+    }
+
+    /* Réseaux sociaux en ligne verticalement */
+    .social-line {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* Taille du texte et padding pour mobile */
+    h1 {
+        font-size: 2rem;
+    }
+
+    .section-title {
+        font-size: 1.4rem;
+    }
+
+    .block,
+    .social-block {
+        font-size: 1rem;
+        padding: 15px;
+    }
+
+    .photo-crop {
+        width: 150px;
+        height: 150px;
+        margin-bottom: 15px;
+    }
+
+    body {
+        padding: 20px 10px;
+    }
 }

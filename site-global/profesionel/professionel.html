@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio Ewen Huou</title>
+    <link rel="icon" href="../../image/logo.png" type="image/png">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="professionel.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav>
+            <a href="../../index.html" class="nav-retour">retour</a>
+            <a href="../presentation/presentation.html">Accueil</a>
+            <a href="../personel/personel.html">Personnel</a>
+            <a href="professionel.html" class="active">Professionnel</a>
+            <a href="../academique/academique.html">Académique</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- Image de Profil -->
+        <div class="photo-crop"></div>
+
+        <h1>Projet professionnel</h1>
+        <p class="description">
+            Vous retrouverez ici tous mes Projets <br>
+            professionnels.
+        </p>
+
+        <!-- =====================
+             FRESQUE TEMPORELLE
+             Pour ajouter un projet :
+               1. Dupliquer un <div class="timeline-item">
+               2. Modifier data-src, data-date, data-title, data-lieu
+               3. Créer le fichier HTML correspondant dans experience/
+             Alterner .left / .right pour l'effet frise.
+        ===================== -->
+        <div class="timeline-wrapper">
+
+            <!-- Ligne verticale -->
+            <div class="timeline-line"></div>
+
+            <!-- ══ DÉBUT ══ -->
+            <div class="timeline-item left active"
+                 data-src="experience/exp1.html"
+                 data-date="Début">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <span class="tl-label">Début</span>
+                </div>
+            </div>
+
+            <!-- ══ PROJET 1 ══ -->
+            <div class="timeline-item right"
+                 data-src="experience/exp2.html"
+                 data-date="Juin 2024">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <span class="tl-date">Juin 2024</span>
+                    <span class="tl-label">Stage Développeur Web</span>
+                </div>
+            </div>
+
+            <!-- ══ PROJET 2 ══ -->
+            <div class="timeline-item left"
+                 data-src="experience/exp3.html"
+                 data-date="Sept 2024">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <span class="tl-date">Sept 2024</span>
+                    <span class="tl-label">Alternance Intégrateur</span>
+                </div>
+            </div>
+
+            <!-- ══ AUJOURD'HUI ══ -->
+            <div class="timeline-item right"
+                 data-src="experience/exp4.html"
+                 data-date="Aujourd'hui">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <span class="tl-label">Aujourd'hui</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="experience-content">
+            <iframe
+                id="experienceFrame"
+                src="experience/exp1.html"
+                frameborder="0">
+            </iframe>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 – Ewen Huou. Tous droits réservés.<br>mise à jour: 12/05/2026</p>
+    </footer>
+
+    <script src="professionel.js"></script>
+</body>
+</html>
