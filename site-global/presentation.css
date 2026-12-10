@@ -1,0 +1,110 @@
+/* =====================
+   PRESENTATION – STYLE EDITORIAL
+===================== */
+
+.presentation {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* TITRE */
+.page-title {
+    font-size: 56px;
+    font-weight: 600;
+    text-align: left;
+    margin-bottom: 120px;
+    letter-spacing: -1px;
+}
+
+/* =====================
+   INTRO
+===================== */
+
+.intro {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 80px;
+    align-items: center;
+    margin-bottom: 160px;
+}
+
+.intro-text {
+    text-align: left;
+}
+
+.intro-text h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.intro-text p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #cfcfcf;
+    margin-bottom: 25px;
+}
+
+.intro-image img {
+    width: 100%;
+    border-radius: 28px;
+    object-fit: cover;
+}
+
+/* =====================
+   BLOCS GENERAUX
+===================== */
+
+.bloc {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+    align-items: center;
+    margin-bottom: 180px;
+}
+
+.bloc.reverse {
+    direction: rtl;
+}
+
+.bloc.reverse > * {
+    direction: ltr;
+}
+
+.bloc-text {
+    text-align: left;
+}
+
+.bloc-text h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.bloc-text p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #cfcfcf;
+    margin-bottom: 20px;
+}
+
+/* =====================
+   IMAGES
+===================== */
+
+.bloc-image img {
+    width: 100%;
+    border-radius: 26px;
+}
+
+.bloc-iframe {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.bloc-iframe iframe {
+    width: 100%;
+    max-width: 380px;
+    aspect-ratio: 16 / 10;
+    border-radius: 18px;
+    border: 2px solid #ffffff;
+}

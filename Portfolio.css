@@ -223,3 +223,17 @@ h1 {
 .copy-btn:hover {
     background: #666;
 }
+
+.footer {
+    background: #0e0e14;
+    color: #aaa;
+    padding: 30px 20px;
+    text-align: center;
+    margin-top: 100px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}

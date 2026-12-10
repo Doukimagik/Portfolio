@@ -1,0 +1,129 @@
+/* =====================
+   RESET / BASE
+===================== */
+
+html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+
+    /* Scroll actif mais invisible */
+    overflow-y: scroll;
+    scrollbar-width: none; /* Firefox */
+}
+
+/* Chrome, Edge, Safari */
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+    background: transparent;
+}
+
+/* =====================
+   BODY
+===================== */
+
+body {
+    background: #0e0e14;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* =====================
+   HEADER FIXE
+===================== */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(14, 14, 20, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    padding: 15px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+/* =====================
+   NAVIGATION
+===================== */
+
+.header nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+/* Liens */
+.header nav a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Hover */
+.header nav a:hover {
+    color: white;
+}
+
+/* Lien actif */
+.header nav a.active {
+    color: white;
+}
+
+/* Soulignement animé */
+.header nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: #5f7cff;
+    transition: width 0.3s ease;
+}
+
+/* Hover + actif */
+.header nav a:hover::after,
+.header nav a.active::after {
+    width: 100%;
+}
+
+/* =====================
+   CONTENU
+===================== */
+
+/* Décalage pour ne pas passer sous le header */
+main.container {
+    margin-top: 120px;
+}
+
+.footer {
+    background: #0e0e14;
+    color: #aaa;
+    padding: 30px 20px;
+    text-align: center;
+    margin-top: 100px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* Lien retour */
+.header nav a.nav-retour {
+    font-size: 12px;        /* plus petit */
+    margin-top: 6px;        /* descend légèrement */
+    opacity: 0.7;           /* optionnel : plus discret */
+}
